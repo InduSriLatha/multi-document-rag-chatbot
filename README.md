@@ -102,6 +102,11 @@ GROQ_API_KEY=your_groq_api_key
 ```bash
 streamlit run app.py
 ```
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/041b721b-be57-4f9d-9341-ab03f213ec35" />
+
+<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/c12aa282-2e73-4ccc-95b6-39e0deb4dda8" />
+
+
 
 ## 💡 Example Use Cases
 
